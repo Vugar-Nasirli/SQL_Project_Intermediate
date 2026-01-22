@@ -247,5 +247,5 @@ Query: [4_active_customers_target_analysis](/4_active_customers_target_analysis.
 
 ## Technical Details
 - **Database:** PostgreSQL
-- **Analysis Tools:** PostgreSQL pgAdmin4, DBeaver, Google Colab
+- **Analysis Tools:** PostgreSQL PGadmin, DBeaver, Google Colab
 - **Visualization:** ChatGPT 
